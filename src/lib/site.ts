@@ -290,6 +290,20 @@ export const officeStaff: OfficeStaffProfile[] = [
     image: "/raja-babu-singhiwal.jpg",
     bio: "Supports day-to-day office administration, digital documentation, record keeping, data entry and Tally-based accounting assistance. He holds a B.A. from the University of Kota, along with a Diploma in Computer Applications and Tally certification.",
   },
+  {
+    name: "Bhumi Jangam",
+    role: "Office Administration & Accounts Support",
+    initials: "BJ",
+    image: "/bhumi-jangam.jpg",
+    bio: "Assists with day-to-day office administration, billing and accounts, data entry, digital documentation and MIS reporting, with practical experience in stock billing, Tally operations and MIS work in the banking and finance sector. She is pursuing a B.A. from the University of Kota and holds an Advanced Diploma in Information Technology and System Management (ADITSM).",
+  },
+  {
+    name: "Vanshita Singhal",
+    role: "Office Administration & Client Communication Support",
+    initials: "VS",
+    image: "/vanshita-singhal.jpg",
+    bio: "Assists with day-to-day office administration, client communication, enquiry handling, telephonic follow-ups, documentation and record maintenance. She brings one year of experience as a Caller at Hero Finance, Sawai Madhopur, and holds a B.A. from the University of Kota.",
+  },
 ];
 
 export const advocates: AdvocateProfile[] = [
