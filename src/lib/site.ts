@@ -271,14 +271,25 @@ export type OfficeStaffProfile = {
   role: string;
   image?: string;
   initials: string;
+  /** Short description shown under the role on the Office Team card. */
+  bio?: string;
 };
 
 export const officeStaff: OfficeStaffProfile[] = [
   {
-    name: "John Doe",
-    role: "Office Manager",
-    initials: "JD",
-  }
+    name: "Vikram Singh Bairwa",
+    role: "Office Administration & Operations Support",
+    initials: "VB",
+    image: "/vikram-singh-bairwa.jpg",
+    bio: "Manages day-to-day office operations, records, documentation and administrative coordination, supporting the smooth running of the firm. He holds a B.A., a Polytechnic Diploma in Electrical Engineering and a Diploma in Computer Applications.",
+  },
+  {
+    name: "Raja Babu Singhiwal",
+    role: "Office Administration & Administrative Support",
+    initials: "RS",
+    image: "/raja-babu-singhiwal.jpg",
+    bio: "Supports day-to-day office administration, digital documentation, record keeping, data entry and Tally-based accounting assistance. He holds a B.A. from the University of Kota, along with a Diploma in Computer Applications and Tally certification.",
+  },
 ];
 
 export const advocates: AdvocateProfile[] = [

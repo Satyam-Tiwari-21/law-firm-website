@@ -117,9 +117,10 @@ export function OfficeStaffCards() {
       <div className="mt-16">
         <SectionHeading eyebrow="Our Team" title="Office Team" center />
       </div>
-      <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-8 lg:grid-cols-3">
+      {/* Flex-wrap (not grid) so a short last row stays centred. */}
+      <div className="mt-8 flex flex-wrap justify-center gap-4 sm:gap-8">
         {officeStaff.map((s, i) => (
-          <Reveal key={s.name} delay={i * 120} className="group flex flex-col border border-border bg-card shadow-elegant">
+          <Reveal key={s.name} delay={i * 120} className="group flex w-full flex-col border border-border bg-card shadow-elegant sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)]">
             <div className="relative grid aspect-[4/5] place-items-center overflow-hidden bg-navy">
               {s.image ? (
                 <img src={s.image} alt={`${s.name}, ${s.role}`} className="absolute inset-0 h-full w-full object-cover object-top" />
@@ -133,6 +134,7 @@ export function OfficeStaffCards() {
             <div className="p-4 text-center sm:p-8">
               <h3 className="text-lg leading-tight text-navy sm:mt-3 sm:text-2xl">{s.name}</h3>
               <p className="eyebrow mt-2 !text-[0.6rem] !tracking-[0.18em] sm:!text-[0.72rem] sm:!tracking-[0.28em]">{s.role}</p>
+              {s.bio && <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.bio}</p>}
             </div>
           </Reveal>
         ))}
