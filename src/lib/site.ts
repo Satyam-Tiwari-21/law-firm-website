@@ -262,6 +262,8 @@ export type AdvocateProfile = {
   education?: string;
   /** Show this card only on the Co-Counsel page, not in general advocate listings. */
   coCounselOnly?: boolean;
+  /** Show this card on the All Profiles page (/advocates) but not in the home-page / leadership grid. */
+  allProfilesOnly?: boolean;
 };
 
 export type OfficeStaffProfile = {
@@ -296,13 +298,20 @@ export const advocates: AdvocateProfile[] = [
     name: "Abhay Kumar Gupta",
     role: "Co-Counsel / Advocate",
     initials: "AG",
-    image: "/abhay.png",
-    coCounselOnly: true,
-    shortBio: "25+ years of experience in civil, criminal, and revenue matters, with extensive courtroom expertise.",
-    biography: "Advocate Abhay Kumar Gupta is an experienced legal professional with over 25 years of practice since 1999. He specializes in civil, criminal, and revenue matters, with extensive experience representing clients before District and Sessions Courts, other subordinate courts, and District Collectorate proceedings. He holds an M.A. and LL.B., bringing substantial legal expertise and practical courtroom experience.",
+    image: "/abhay-kumar-gupta.webp",
+    allProfilesOnly: true,
+    shortBio: "27+ years of practice in civil, criminal and revenue law before the courts of Sawai Madhopur.",
+    biography: "Abhay Kumar Gupta is an advocate based in Sawai Madhopur, Rajasthan, with over 27 years of legal practice since his enrolment on 3 October 1999. He holds an M.A. and an LL.B., and his practice spans civil, criminal and revenue matters, representing clients before the District and Sessions Court, subordinate courts, the District Collector’s Court and other revenue courts. Over his career he has built a thorough understanding of litigation and judicial practice, with a focus on protecting clients’ legal interests through informed guidance and effective representation.",
     qualifications: ["M.A.", "LL.B."],
-    practiceAreas: ["Civil Matters", "Criminal Matters", "Revenue Matters"],
-    experience: "Practicing since 1999 in District and Sessions Courts, other subordinate courts, and District Collectorate proceedings."
+    practiceAreas: [
+      "Civil Law and Litigation",
+      "Criminal Law and Litigation",
+      "Revenue Law",
+      "Property and Land-Related Disputes",
+      "Legal Consultation and Advisory",
+      "Court Representation",
+    ],
+    experience: "Practising since 1999 (enrolled 3 October 1999) before the District and Sessions Court, subordinate courts, the District Collector’s Court and other revenue courts. Office: District Court Complex, Sawai Madhopur, Rajasthan.",
   },
   {
     slug: "preeti-meena",
@@ -352,10 +361,87 @@ export const advocates: AdvocateProfile[] = [
     practiceAreas: ["Criminal Law", "Civil Disputes", "Revenue Matters", "Motor Accident Cases"],
     experience: "Practicing in the Rajasthan High Court, Jaipur, with a focus on criminal law, civil disputes, revenue matters, and motor accident cases."
   },
+  {
+    slug: "manisha-sharma",
+    name: "Manisha Sharma",
+    role: "Advocate & Legal Consultant",
+    initials: "MS",
+    image: "/manisha-sharma.jpg",
+    allProfilesOnly: true,
+    shortBio: "Advocate before the Rajasthan High Court, Jaipur Bench, specialising in civil and criminal litigation and human rights law.",
+    biography: "Manisha Sharma is a practising advocate before the Rajasthan High Court, Jaipur Bench, and the District and Sessions Courts of Sawai Madhopur and Bikaner. Holding a postgraduate specialisation in Human Rights Law, she brings a research-oriented, analytical approach to civil and criminal litigation, constitutional matters, family and matrimonial disputes, commercial and banking recovery matters, and legal advisory work. She is committed to protecting individual rights and promoting access to justice, with representation grounded in professional ethics, confidentiality and integrity.",
+    qualifications: [
+      "LL.M. (Human Rights Law) — Government Law P.G. College, Bikaner",
+      "B.A. LL.B. — Mody University of Science and Technology, Rajasthan",
+    ],
+    practiceAreas: [
+      "Civil and Criminal Litigation",
+      "Constitutional Law and Human Rights",
+      "Family and Matrimonial Law",
+      "Banking and Financial Recovery",
+      "Commercial Disputes and Arbitration",
+      "Property Law and Title Verification",
+    ],
+    experience: "Practising before the Rajasthan High Court, Jaipur Bench, and the District and Sessions Courts of Sawai Madhopur and Bikaner, with interests in legal research, statutory interpretation and criminal jurisprudence.",
+  },
+  {
+    slug: "neeku-rathore",
+    name: "Neeku Rathore",
+    role: "Legal Professional",
+    initials: "NR",
+    image: "/neeku-rathore.jpg",
+    allProfilesOnly: true,
+    shortBio: "Legal professional with an LL.M. in Human Rights and a background in psychology and counselling.",
+    biography: "Neeku Rathore is a legal professional based in Jaipur, Rajasthan, with academic training in law, human rights, psychology and counselling. She holds an LL.M. in Human Rights and an LL.B. from the University of Rajasthan, along with a postgraduate degree in Psychology and a Postgraduate Diploma in Guidance and Counselling. This multidisciplinary background allows her to approach legal and social matters with an understanding of human behaviour, individual rights and psychological well-being, combining legal knowledge and analytical thinking with empathy and a commitment to human rights and social welfare.",
+    qualifications: [
+      "LL.M. (Human Rights) — University of Rajasthan",
+      "LL.B. — University of Rajasthan",
+      "Postgraduation in Psychology — University of Rajasthan",
+      "PG Diploma in Guidance and Counselling — MJRP University, Jaipur",
+      "Graduation — Maharani College, University of Rajasthan",
+    ],
+    practiceAreas: [
+      "Human Rights Law",
+      "Legal Research and Analysis",
+      "Guidance and Counselling",
+      "Psychology and Human Behaviour",
+      "Intellectual Property Rights",
+      "Women's Empowerment and Social Welfare",
+    ],
+    experience: "Practical exposure through an internship at SMS Psychiatric Centre, Jaipur, and experience at Manomaya Holistic Centre, Jaipur. She has also taken part in international conferences and professional programmes on intellectual property rights, nationalism, women's empowerment and leadership.",
+  },
+  {
+    slug: "daisy-jain",
+    name: "Daisy Jain",
+    role: "Advocate",
+    initials: "DJ",
+    image: "/daisy-jain.jpg",
+    allProfilesOnly: true,
+    shortBio: "Practising advocate at the Sessions Court, Bani Park, Jaipur, focused on legal drafting, case analysis and litigation support.",
+    biography: "Daisy Jain is a practising advocate based in Jaipur, Rajasthan, appearing at the Sessions Court, Bani Park, Jaipur. She holds an LL.B. from Dr. Bhimrao Ambedkar Law University, Jaipur, along with an M.A. and a B.A. from Government Girls College, Sawai Madhopur. Her work covers legal documentation, drafting, case analysis, evidence review and litigation support, including identifying legal issues, assisting in case preparation and drafting applications, notices and case summaries. She approaches every matter with diligence, attention to detail and a sound understanding of judicial procedure.",
+    qualifications: [
+      "LL.B. (2024) — Dr. Bhimrao Ambedkar Law University, Jaipur",
+      "M.A. (2016) — Government Girls College, Sawai Madhopur",
+      "B.A. (2014) — Government Girls College, Sawai Madhopur",
+      "RS-CIT — Rajasthan State Certificate in Information Technology",
+    ],
+    practiceAreas: [
+      "Legal Drafting and Documentation",
+      "Case Analysis and Issue Identification",
+      "Litigation and Case Preparation Support",
+      "Evidence Review and Document Verification",
+      "Court Procedures and Judicial Practice",
+      "Legal Strategy Support",
+    ],
+    experience: "Practising advocate at the Sessions Court, Bani Park, Jaipur, managing case files, reviewing legal documents, drafting applications, notices and case summaries, and assisting in case preparation and legal strategy.",
+  },
 ];
 
-/** Advocates shown in general listings (Home, /advocates, "More Profiles"). */
+/** Advocates shown on the All Profiles page (/advocates) and in profile-page suggestions. */
 export const listedAdvocates = advocates.filter((a) => !a.coCounselOnly);
+
+/** Advocates shown in the home-page / leadership grid. */
+export const featuredAdvocates = listedAdvocates.filter((a) => !a.allProfilesOnly);
 
 export const vision = "To become a trusted one-stop legal and business support firm that makes justice and professional services accessible and affordable for all.";
 export const mission = "To provide qualified, ethical legal assistance; promote legal aid and awareness for underserved communities; explore technology-enabled dispute resolution; and deliver integrated support for startups, MSMEs, and institutions.";
