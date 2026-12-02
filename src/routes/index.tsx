@@ -56,7 +56,7 @@ function Home() {
         </div>
       </section>
 
-      <AdvocateGrid />
+      <AdvocateGrid showMoreLink />
 
       {/* Services */}
       <section className="bg-background py-16 md:py-24 lg:py-32">

@@ -142,7 +142,7 @@ export function OfficeStaffCards() {
 }
 
 
-export function AdvocateGrid() {
+export function AdvocateGrid({ showMoreLink = false }: { showMoreLink?: boolean }) {
   return (
     <section className="py-16 md:py-24 lg:py-32">
       <div className="container-x">
@@ -160,6 +160,11 @@ export function AdvocateGrid() {
             </div>
           ))}
         </div>
+        {showMoreLink && (
+          <div className="mt-10 flex justify-center md:mt-14">
+            <GoldButton to="/advocates/">More Profiles</GoldButton>
+          </div>
+        )}
       </div>
     </section>
   );
