@@ -115,7 +115,7 @@ export function OfficeStaffCards() {
   return (
     <>
       <div className="mt-16">
-        <SectionHeading eyebrow="Our Team" title="Office Staff" center />
+        <SectionHeading eyebrow="Our Team" title="Office Team" center />
       </div>
       <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-8 lg:grid-cols-3">
         {officeStaff.map((s, i) => (
