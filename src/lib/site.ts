@@ -243,7 +243,7 @@ export const leaders = [
     role: "Co-Founder",
     initials: "BB",
     image: "/bhagwat-ram-brar.png",
-    bio: "Co-Founder of Justice Law Bridge Legal Services and founder of Paras Holistics Health and wellness centere.",
+    bio: "Co-Founder of Justice Law Bridge Legal Services and founder of Paras Holistics Health and wellness centre. He brings 20+ years of professional experience to the firm.",
   },
 ];
 
