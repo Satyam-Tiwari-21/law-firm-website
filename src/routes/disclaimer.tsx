@@ -3,7 +3,7 @@ import { seo } from "@/lib/site";
 import { LegalPage } from "@/components/site/LegalPage";
 
 export const Route = createFileRoute("/disclaimer")({
-  head: () => seo("Disclaimer — Justice Law Bridge Legal Services LLP", "Information on this website is general in nature and does not create an advocate-client relationship."),
+  head: () => seo("Disclaimer — Justice Law Bridge Legal Services", "Information on this website is general in nature and does not create an advocate-client relationship."),
   component: () => (
     <LegalPage title="Disclaimer">
       <p>The information on this website is provided for general informational purposes only. It is not legal, financial or professional advice and should not be relied upon as a substitute for advice on your specific circumstances.</p>

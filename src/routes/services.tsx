@@ -7,7 +7,7 @@ import { GoldButton, PageHero, SectionHeading } from "@/components/site/Blocks";
 import { ConsultationForm } from "@/components/site/ConsultationForm";
 
 export const Route = createFileRoute("/services")({
-  head: () => seo("Our Services — Justice Law Bridge Legal Services LLP", "Legal services and advocacy, dispute resolution, financial and office support, startup services, and corporate consulting."),
+  head: () => seo("Our Services — Justice Law Bridge Legal Services", "Legal services and advocacy, dispute resolution, financial and office support, startup services, and corporate consulting."),
   component: Services,
 });
 

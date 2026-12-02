@@ -5,7 +5,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { CTASection, LeadershipCards, PageHero, SectionHeading, VisionMission } from "@/components/site/Blocks";
 
 export const Route = createFileRoute("/about")({
-  head: () => seo("About the Firm — Justice Law Bridge Legal Services LLP", "An integrated legal, financial and business support firm in Sawai Madhopur, Rajasthan, committed to ethical and accessible professional guidance."),
+  head: () => seo("About the Firm — Justice Law Bridge Legal Services", "An integrated legal, financial and business support firm in Sawai Madhopur, Rajasthan, committed to ethical and accessible professional guidance."),
   component: About,
 });
 
@@ -19,7 +19,7 @@ const philosophy = [
 function About() {
   return (
     <>
-      <PageHero image={library} eyebrow="About the Firm" title="A Bridge Between People, Business and Justice." intro="Justice Law Bridge Legal Services LLP brings legal assistance, dispute resolution, financial consultancy, business advisory, compliance and startup support together under one roof." />
+      <PageHero image={library} eyebrow="About the Firm" title="A Bridge Between People, Business and Justice." intro="Justice Law Bridge Legal Services brings legal assistance, dispute resolution, financial consultancy, business advisory, compliance and startup support together under one roof." />
       <section className="py-16 md:py-24 lg:py-32">
         <div className="container-x grid gap-10 md:gap-16 lg:grid-cols-2">
           <SectionHeading eyebrow="Our Approach" title="Built as an integrated professional practice." />

@@ -3,7 +3,7 @@ import { seo } from "@/lib/site";
 import { AdvocateGrid, CTASection, LeadershipCards, PageHero } from "@/components/site/Blocks";
 
 export const Route = createFileRoute("/leadership")({
-  head: () => seo("Leadership — Justice Law Bridge Legal Services LLP", "Meet the directors and co-counsel advocates of Justice Law Bridge Legal Services LLP, Sawai Madhopur, Rajasthan."),
+  head: () => seo("Leadership — Justice Law Bridge Legal Services", "Meet the directors and co-counsel advocates of Justice Law Bridge Legal Services, Sawai Madhopur, Rajasthan."),
   component: Leadership,
 });
 

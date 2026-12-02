@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Justice Law Bridge Legal Services LLP" },
+      { title: "Justice Law Bridge Legal Services" },
       { name: "description", content: "Integrated legal, financial and business support from Sawai Madhopur, Rajasthan." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -6,7 +6,7 @@ import { PageHero } from "@/components/site/Blocks";
 import { ConsultationForm } from "@/components/site/ConsultationForm";
 
 export const Route = createFileRoute("/contact")({
-  head: () => seo("Contact & Consultation — Justice Law Bridge Legal Services LLP", "Call +91 82332 24091, email Justicelawllp@gmail.com, or request a consultation with our team in Sawai Madhopur, Rajasthan."),
+  head: () => seo("Contact & Consultation — Justice Law Bridge Legal Services", "Call +91 82332 24091, email Justicelawllp@gmail.com, or request a consultation with our team in Sawai Madhopur, Rajasthan."),
   component: Contact,
 });
 
@@ -24,7 +24,7 @@ function Contact() {
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-14">
           <div>
             <p className="eyebrow">Our Office</p>
-            <h2 className="mt-4 text-3xl leading-tight text-navy sm:text-4xl">Justice Law Bridge Legal Services LLP</h2>
+            <h2 className="mt-4 text-3xl leading-tight text-navy sm:text-4xl">Justice Law Bridge Legal Services</h2>
             <span className="gold-rule mt-6" />
             <ul className="mt-10 space-y-6">
               {items.map((it) => {

@@ -4,7 +4,7 @@ import {
 } from "lucide-react";
 
 export const firm = {
-  name: "Justice Law Bridge Legal Services LLP",
+  name: "Justice Law Bridge Legal Services",
   short: "Justice Law Bridge",
   tagline: "Bridging People and Justice.",
   phone: "+91 82332 24091",
@@ -236,14 +236,14 @@ export const leaders = [
     role: "Founder",
     initials: "VB",
     image: "/vikash.jpeg",
-    bio: "Vikash Brar is a practicing advocate and the Founder of Justice Law Bridge Legal Services LLP. With a strong academic background—including BCA, MCA, LL.B., and LL.M. degrees, and currently pursuing a Ph.D. in Law—he brings a deep, multifaceted understanding to the legal field. His practice experience spans the Rajasthan High Court, Jaipur Bench, and the Sessions Court in Sawai Madhopur, where he focuses on effective dispute resolution and robust client representation.",
+    bio: "Vikash Brar is a practicing advocate and the Founder of Justice Law Bridge Legal Services. With a strong academic background—including BCA, MCA, LL.B., and LL.M. degrees, and currently pursuing a Ph.D. in Law—he brings a deep, multifaceted understanding to the legal field. His practice experience spans the Rajasthan High Court, Jaipur Bench, and the Sessions Court in Sawai Madhopur, where he focuses on effective dispute resolution and robust client representation.",
   },
   {
     name: "Bhagwat Ram Barar",
     role: "Co-Founder",
     initials: "BB",
     image: "/bhagwat-ram-brar.png",
-    bio: "Co-Founder of Justice Law Bridge Legal Services LLP and founder of Paras Holistics Health and wellness centere.",
+    bio: "Co-Founder of Justice Law Bridge Legal Services and founder of Paras Holistics Health and wellness centere.",
   },
 ];
 

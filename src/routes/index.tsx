@@ -9,7 +9,7 @@ import { AdvocateGrid, CTASection, GoldButton, LeadershipCards, SectionHeading, 
 
 export const Route = createFileRoute("/")({
   head: () => seo(
-    "Justice Law Bridge Legal Services LLP — Legal, Financial & Business Support",
+    "Justice Law Bridge Legal Services — Legal, Financial & Business Support",
     "Legal assistance, dispute resolution, financial consultancy, compliance and startup advisory under one roof in Sawai Madhopur, Rajasthan.",
   ),
   component: Home,

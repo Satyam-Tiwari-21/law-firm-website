@@ -3,7 +3,7 @@ import { seo, listedAdvocates } from "@/lib/site";
 import { PageHero, AdvocateCard, OfficeStaffCards } from "@/components/site/Blocks";
 
 export const Route = createFileRoute("/advocates/")({
-  head: () => seo("Our Advocates — Justice Law Bridge Legal Services LLP", "Meet the experienced professionals supporting every matter at Justice Law Bridge."),
+  head: () => seo("Our Advocates — Justice Law Bridge Legal Services", "Meet the experienced professionals supporting every matter at Justice Law Bridge."),
   component: Advocates,
 });
 

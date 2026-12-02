@@ -3,7 +3,7 @@ import { firm, seo } from "@/lib/site";
 import { LegalPage } from "@/components/site/LegalPage";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => seo("Privacy Policy — Justice Law Bridge Legal Services LLP", "How Justice Law Bridge handles personal information shared through this website."),
+  head: () => seo("Privacy Policy — Justice Law Bridge Legal Services", "How Justice Law Bridge handles personal information shared through this website."),
   component: () => (
     <LegalPage title="Privacy Policy">
       <p>We respect your privacy. Information you share with us — such as your name, phone number, email and a description of your requirement — is used only to respond to your enquiry.</p>

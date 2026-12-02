@@ -5,7 +5,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { CTASection, PageHero } from "@/components/site/Blocks";
 
 export const Route = createFileRoute("/industries")({
-  head: () => seo("Industries & Clients — Justice Law Bridge Legal Services LLP", "Professional support for individuals, startups, MSMEs, companies, institutions and educational communities."),
+  head: () => seo("Industries & Clients — Justice Law Bridge Legal Services", "Professional support for individuals, startups, MSMEs, companies, institutions and educational communities."),
   component: Industries,
 });
 
