@@ -318,7 +318,7 @@ export const advocates: AdvocateProfile[] = [
     shortBio: "Experienced advocate specializing in dispute resolution, client representation, and commercial law.",
     biography: "As a Founder of the firm and a practicing advocate, Vikash Brar brings a wealth of academic knowledge and practical experience. He is actively involved in legal practice at the Rajasthan High Court, Jaipur Bench, and the Sessions Court in Sawai Madhopur. His work is centered on effective dispute resolution, dedicated client representation, and promoting legal awareness. With qualifications including BCA, MCA, LL.B., and LL.M., and a Ph.D. in Law in progress, he is committed to both the practice and the advancement of legal scholarship.",
     qualifications: ["Ph.D. in Law (Pursuing)", "LL.M.", "LL.B.", "MCA", "BCA"],
-    practiceAreas: ["Dispute Resolution", "Client Representation", "Legal Awareness", "Women's Rights", "Legal Education", "Legal Research"],
+    practiceAreas: ["Dispute Resolution", "Client Representation", "Legal Awareness", "Women's Rights", "Legal Education", "Legal Research", "Legal Aid"],
   },
   {
     slug: "abhay-kumar-gupta",
