@@ -240,7 +240,7 @@ export const leaders = [
   },
   {
     name: "Bhagwat Ram Barar",
-    role: "Co-Founder",
+    role: "Co-Founder and Director",
     initials: "BB",
     image: "/bhagwat-ram-brar.png",
     bio: "Co-Founder of Justice Law Bridge Legal Services and founder of Paras Holistics Health and wellness centre. He brings 20+ years of professional experience to the firm.",
