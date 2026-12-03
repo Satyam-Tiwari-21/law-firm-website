@@ -366,17 +366,6 @@ export const advocates: AdvocateProfile[] = [
     experience: "Practicing in the District and Sessions Court, Sawai Madhopur, with experience in handling family disputes and matrimonial matters. Provides legal counselling and client guidance in sensitive legal matters. Known for maintaining composure under pressure, a strong sense of responsibility and ethics, and an empathetic approach toward clients. Associated with the International Human Rights Security Foundation."
   },
   {
-    slug: "akshay-rai-goyal",
-    name: "Akshay Rai Goyal",
-    role: "Co-Counsel / Advocate",
-    initials: "AG",
-    image: "/akshay.jpeg",
-    shortBio: "Legal professional specializing in corporate law, property matters, and regulatory compliance.",
-    biography: "Adv. Akshay Rai Goyal is a legal professional specializing in Corporate & Company Law, Property Matters, Legal Drafting, and Regulatory Compliance. With extensive experience in finance, accounting, and auditing, he brings a multidisciplinary perspective to legal and corporate matters. He is also pursuing Company Secretary (CS) Professional qualifications, strengthening his expertise in corporate governance and compliance.",
-    qualifications: ["LL.B.", "B.A.", "CS (Professional) Pursuing"],
-    practiceAreas: ["Corporate & Company Law", "Property Matters", "Legal Drafting", "Regulatory Compliance"],
-  },
-  {
     slug: "ananth-shankar-sharma",
     name: "Ananth Shankar Sharma",
     role: "Co-Counsel / Advocate",
@@ -387,6 +376,17 @@ export const advocates: AdvocateProfile[] = [
     qualifications: ["LL.M.", "LL.B."],
     practiceAreas: ["Criminal Law", "Civil Disputes", "Revenue Matters", "Motor Accident Cases", "DPDP Act Compliance Services"],
     experience: "Practicing in the Rajasthan High Court, Jaipur, with a focus on criminal law, civil disputes, revenue matters, and motor accident cases."
+  },
+  {
+    slug: "akshay-rai-goyal",
+    name: "Akshay Rai Goyal",
+    role: "Co-Counsel / Advocate",
+    initials: "AG",
+    image: "/akshay.jpeg",
+    shortBio: "Legal professional specializing in corporate law, property matters, and regulatory compliance.",
+    biography: "Adv. Akshay Rai Goyal is a legal professional specializing in Corporate & Company Law, Property Matters, Legal Drafting, and Regulatory Compliance. With extensive experience in finance, accounting, and auditing, he brings a multidisciplinary perspective to legal and corporate matters. He is also pursuing Company Secretary (CS) Professional qualifications, strengthening his expertise in corporate governance and compliance.",
+    qualifications: ["LL.B.", "B.A.", "CS (Professional) Pursuing"],
+    practiceAreas: ["Corporate & Company Law", "Property Matters", "Legal Drafting", "Regulatory Compliance"],
   },
   {
     slug: "manisha-sharma",
