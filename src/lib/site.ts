@@ -414,7 +414,7 @@ export const advocates: AdvocateProfile[] = [
   {
     slug: "neeku-rathore",
     name: "Neeku Rathore",
-    role: "Legal Professional",
+    role: "Advocate / Legal Professional",
     initials: "NR",
     image: "/neeku-rathore.jpg",
     allProfilesOnly: true,
