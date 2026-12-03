@@ -12,6 +12,8 @@ export const firm = {
   whatsapp: "https://wa.me/918233224091",
   email: "Justicelawllp@gmail.com",
   location: "Sawai Madhopur, Rajasthan, India",
+  address: "Aastha Circle, Near Gemini Dental Hospital, Bajariya, Sawai Madhopur, Rajasthan",
+  mapsUrl: "https://maps.app.goo.gl/vBsPeyBHdGVv95M2A",
   mobile: "8233224091",
   hours: "9AM to 7PM"
 };
