@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ArrowRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import hero from "@/assets/hero-columns.jpg";
 import { firm, seo } from "@/lib/site";
 import { PageHero } from "@/components/site/Blocks";
@@ -15,7 +15,7 @@ function Contact() {
     { icon: Phone, k: "Phone", v: firm.phone, href: firm.phoneHref },
     { icon: Mail, k: "Email", v: firm.email, href: `mailto:${firm.email}` },
     { icon: MessageCircle, k: "WhatsApp", v: "Message us on WhatsApp", href: firm.whatsapp },
-    { icon: MapPin, k: "Office", v: firm.location },
+    { icon: MapPin, k: "Office", v: firm.address, href: firm.mapsUrl },
   ];
   return (
     <>
@@ -29,10 +29,12 @@ function Contact() {
             <ul className="mt-10 space-y-6">
               {items.map((it) => {
                 const body = (<><it.icon className="mt-1 h-5 w-5 shrink-0 text-gold" /><span><span className="eyebrow block">{it.k}</span><span className="mt-1 block text-base text-navy wrap-anywhere sm:text-lg">{it.v}</span></span></>);
-                return <li key={it.k}>{it.href ? <a href={it.href} target={it.k === "WhatsApp" ? "_blank" : undefined} rel="noreferrer" className="flex gap-4 hover:opacity-80">{body}</a> : <div className="flex gap-4">{body}</div>}</li>;
+                return <li key={it.k}>{it.href ? <a href={it.href} target={it.k === "WhatsApp" || it.k === "Office" ? "_blank" : undefined} rel="noreferrer" className="flex gap-4 hover:opacity-80">{body}</a> : <div className="flex gap-4">{body}</div>}</li>;
               })}
             </ul>
-            <p className="mt-10 border-l-2 border-gold bg-ivory p-5 text-sm text-muted-foreground">A map will be added once the precise office address is confirmed.</p>
+            <a href={firm.mapsUrl} target="_blank" rel="noreferrer" className="group mt-10 inline-flex w-full items-center justify-center gap-3 border border-navy px-6 py-4 text-center text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:bg-navy hover:text-navy-foreground sm:w-auto sm:px-7">
+              Open in Google Maps<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </a>
           </div>
           <div className="border border-border p-5 shadow-elegant sm:p-8 md:p-10">
             <h2 className="text-3xl text-navy">Request a Consultation</h2>
