@@ -1,13 +1,13 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { seo, advocates } from "@/lib/site";
+import { seo, listedAdvocates } from "@/lib/site";
 import { PageHero, AdvocateCard } from "@/components/site/Blocks";
 import { GoldButton } from "@/components/site/Blocks";
 import { Reveal } from "@/components/site/Reveal";
 
 // Find the Co-Counsel profiles from the central data source
-const coCounsels = advocates.filter((a) => a.role === "Co-Counsel / Advocate");
+const coCounsels = listedAdvocates.filter((a) => a.role === "Co-Counsel / Advocate");
 // Find other advocates to feature in the "More Profiles" section
-const otherAdvocates = advocates.filter((a) => a.role !== "Co-Counsel / Advocate").slice(0, 3);
+const otherAdvocates = listedAdvocates.filter((a) => a.role !== "Co-Counsel / Advocate").slice(0, 3);
 
 export const Route = createFileRoute("/advocates/co-counsel")({
   head: () => {

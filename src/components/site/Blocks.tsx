@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 import { cn } from "@/lib/utils";
-import { leaders, mission, vision, advocates, featuredAdvocates, type AdvocateProfile, officeStaff, OfficeStaffProfile } from "@/lib/site";
+import { leaders, mission, vision, advocates, featuredAdvocates, mentor, type AdvocateProfile, officeStaff, OfficeStaffProfile } from "@/lib/site";
 
 export function SectionHeading({ eyebrow, title, intro, tone = "light", center }: { eyebrow: string; title: string; intro?: string; tone?: "light" | "dark"; center?: boolean }) {
   return (
@@ -242,6 +242,40 @@ export function FeaturedAdvocate() {
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">{coCounsel.shortBio}</p>
               <div className="mt-8">
                 <GoldButton to={`/advocates/co-counsel`}>View Profile →</GoldButton>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
+export function MeetOurMentor() {
+  if (!mentor) return null;
+
+  return (
+    <section className="bg-ivory py-16 md:py-24">
+      <div className="container-x">
+        <SectionHeading eyebrow="Our Mentor" title="Meet Our Mentor" center />
+        <Reveal delay={120}>
+          <div className="mx-auto mt-10 grid max-w-5xl items-center gap-8 border border-border bg-card p-5 shadow-elegant sm:grid-cols-[2fr_3fr] sm:p-8 md:mt-14 md:gap-12 md:p-12">
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden bg-navy sm:max-w-none">
+              {mentor.image ? (
+                <img src={mentor.image} alt={`${mentor.name}, ${mentor.role}`} className="absolute inset-0 h-full w-full object-cover object-top" />
+              ) : (
+                <div className="grid h-full w-full place-items-center">
+                  <span className="font-serif text-6xl text-gold">{mentor.initials}</span>
+                </div>
+              )}
+            </div>
+            <div>
+              <p className="eyebrow">{mentor.role}</p>
+              <h3 className="mt-3 text-3xl leading-tight text-navy sm:text-4xl">{mentor.name}</h3>
+              <span className="gold-rule mt-5 w-16" />
+              <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">{mentor.shortBio}</p>
+              <div className="mt-8">
+                <GoldButton to="/advocates/mentor">Meet Our Mentor</GoldButton>
               </div>
             </div>
           </div>

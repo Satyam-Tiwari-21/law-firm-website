@@ -264,6 +264,8 @@ export type AdvocateProfile = {
   coCounselOnly?: boolean;
   /** Show this card on the All Profiles page (/advocates) but not in the home-page / leadership grid. */
   allProfilesOnly?: boolean;
+  /** The firm's mentor: shown in the "Meet Our Mentor" section and on /advocates/mentor, not in advocate listings. */
+  mentor?: boolean;
 };
 
 export type OfficeStaffProfile = {
@@ -321,10 +323,10 @@ export const advocates: AdvocateProfile[] = [
   {
     slug: "abhay-kumar-gupta",
     name: "Abhay Kumar Gupta",
-    role: "Co-Counsel / Advocate",
+    role: "Mentor & Senior Advocate",
     initials: "AG",
     image: "/abhay-kumar-gupta.webp",
-    allProfilesOnly: true,
+    mentor: true,
     shortBio: "27+ years of practice in civil, criminal and revenue law before the courts of Sawai Madhopur.",
     biography: "Abhay Kumar Gupta is an advocate based in Sawai Madhopur, Rajasthan, with over 27 years of legal practice since his enrolment on 3 October 1999. He holds an M.A. and an LL.B., and his practice spans civil, criminal and revenue matters, representing clients before the District and Sessions Court, subordinate courts, the District Collector’s Court and other revenue courts. Over his career he has built a thorough understanding of litigation and judicial practice, with a focus on protecting clients’ legal interests through informed guidance and effective representation.",
     qualifications: ["M.A.", "LL.B."],
@@ -463,7 +465,10 @@ export const advocates: AdvocateProfile[] = [
 ];
 
 /** Advocates shown on the All Profiles page (/advocates) and in profile-page suggestions. */
-export const listedAdvocates = advocates.filter((a) => !a.coCounselOnly);
+export const listedAdvocates = advocates.filter((a) => !a.coCounselOnly && !a.mentor);
+
+/** The firm's mentor, featured separately from the advocate listings. */
+export const mentor = advocates.find((a) => a.mentor);
 
 /** Advocates shown in the home-page / leadership grid. */
 export const featuredAdvocates = listedAdvocates.filter((a) => !a.allProfilesOnly);

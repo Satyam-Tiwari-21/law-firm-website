@@ -21,6 +21,7 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as AdvocatesIndexRouteImport } from './routes/advocates.index'
 import { Route as AdvocatesSlugRouteImport } from './routes/advocates/$slug'
 import { Route as AdvocatesCoCounselRouteImport } from './routes/advocates/co-counsel'
+import { Route as AdvocatesMentorRouteImport } from './routes/advocates/mentor'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsRecentJudgmentsIndexRouteImport } from './routes/insights.recent-judgments.index'
 import { Route as InsightsRecentJudgmentsSlugRouteImport } from './routes/insights.recent-judgments.$slug'
@@ -85,6 +86,11 @@ const AdvocatesCoCounselRoute = AdvocatesCoCounselRouteImport.update({
   path: '/advocates/co-counsel',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdvocatesMentorRoute = AdvocatesMentorRouteImport.update({
+  id: '/advocates/mentor',
+  path: '/advocates/mentor',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
   id: '/insights/',
   path: '/insights/',
@@ -115,6 +121,7 @@ export interface FileRoutesByFullPath {
   '/terms': typeof TermsRoute
   '/advocates/$slug': typeof AdvocatesSlugRoute
   '/advocates/co-counsel': typeof AdvocatesCoCounselRoute
+  '/advocates/mentor': typeof AdvocatesMentorRoute
   '/advocates/': typeof AdvocatesIndexRoute
   '/insights/': typeof InsightsIndexRoute
   '/insights/recent-judgments/$slug': typeof InsightsRecentJudgmentsSlugRoute
@@ -132,6 +139,7 @@ export interface FileRoutesByTo {
   '/terms': typeof TermsRoute
   '/advocates/$slug': typeof AdvocatesSlugRoute
   '/advocates/co-counsel': typeof AdvocatesCoCounselRoute
+  '/advocates/mentor': typeof AdvocatesMentorRoute
   '/advocates': typeof AdvocatesIndexRoute
   '/insights': typeof InsightsIndexRoute
   '/insights/recent-judgments/$slug': typeof InsightsRecentJudgmentsSlugRoute
@@ -150,6 +158,7 @@ export interface FileRoutesById {
   '/terms': typeof TermsRoute
   '/advocates/$slug': typeof AdvocatesSlugRoute
   '/advocates/co-counsel': typeof AdvocatesCoCounselRoute
+  '/advocates/mentor': typeof AdvocatesMentorRoute
   '/advocates/': typeof AdvocatesIndexRoute
   '/insights/': typeof InsightsIndexRoute
   '/insights/recent-judgments/$slug': typeof InsightsRecentJudgmentsSlugRoute
@@ -169,6 +178,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/advocates/$slug'
     | '/advocates/co-counsel'
+    | '/advocates/mentor'
     | '/advocates/'
     | '/insights/'
     | '/insights/recent-judgments/$slug'
@@ -186,6 +196,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/advocates/$slug'
     | '/advocates/co-counsel'
+    | '/advocates/mentor'
     | '/advocates'
     | '/insights'
     | '/insights/recent-judgments/$slug'
@@ -203,6 +214,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/advocates/$slug'
     | '/advocates/co-counsel'
+    | '/advocates/mentor'
     | '/advocates/'
     | '/insights/'
     | '/insights/recent-judgments/$slug'
@@ -221,6 +233,7 @@ export interface RootRouteChildren {
   TermsRoute: typeof TermsRoute
   AdvocatesSlugRoute: typeof AdvocatesSlugRoute
   AdvocatesCoCounselRoute: typeof AdvocatesCoCounselRoute
+  AdvocatesMentorRoute: typeof AdvocatesMentorRoute
   AdvocatesIndexRoute: typeof AdvocatesIndexRoute
   InsightsIndexRoute: typeof InsightsIndexRoute
   InsightsRecentJudgmentsSlugRoute: typeof InsightsRecentJudgmentsSlugRoute
@@ -313,6 +326,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdvocatesCoCounselRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/advocates/mentor': {
+      id: '/advocates/mentor'
+      path: '/advocates/mentor'
+      fullPath: '/advocates/mentor'
+      preLoaderRoute: typeof AdvocatesMentorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/insights/': {
       id: '/insights/'
       path: '/insights'
@@ -349,6 +369,7 @@ const rootRouteChildren: RootRouteChildren = {
   TermsRoute: TermsRoute,
   AdvocatesSlugRoute: AdvocatesSlugRoute,
   AdvocatesCoCounselRoute: AdvocatesCoCounselRoute,
+  AdvocatesMentorRoute: AdvocatesMentorRoute,
   AdvocatesIndexRoute: AdvocatesIndexRoute,
   InsightsIndexRoute: InsightsIndexRoute,
   InsightsRecentJudgmentsSlugRoute: InsightsRecentJudgmentsSlugRoute,
