@@ -427,7 +427,7 @@ export const advocates: AdvocateProfile[] = [
     initials: "NR",
     image: "/neeku-rathore.jpg",
     allProfilesOnly: true,
-    shortBio: "Legal professional with an LL.M. in Human Rights and a background in psychology and counselling.",
+    shortBio: "Psychologist / Counsellor",
     biography: "Neeku Rathore is a legal professional based in Jaipur, Rajasthan, with academic training in law, human rights, psychology and counselling. She holds an LL.M. in Human Rights and an LL.B. from the University of Rajasthan, along with a postgraduate degree in Psychology and a Postgraduate Diploma in Guidance and Counselling. This multidisciplinary background allows her to approach legal and social matters with an understanding of human behaviour, individual rights and psychological well-being, combining legal knowledge and analytical thinking with empathy and a commitment to human rights and social welfare.",
     qualifications: [
       "LL.M. (Human Rights) — University of Rajasthan",
