@@ -474,7 +474,7 @@ export const advocates: AdvocateProfile[] = [
   {
     slug: "rahul-kulshrestha",
     name: "Rahul Kulshrestha",
-    role: "Legal Professional & Researcher",
+    role: "Advocate / Law Education",
     initials: "RK",
     image: "/rahul-kulshrestha.webp",
     allProfilesOnly: true,
