@@ -281,6 +281,13 @@ export type OfficeStaffProfile = {
 
 export const officeStaff: OfficeStaffProfile[] = [
   {
+    name: "Sagar Gusaiwal",
+    role: "Office Administration & Finance Operations",
+    initials: "SG",
+    image: "/sagar-gusaiwal.jpg",
+    bio: "Oversees office administration, financial documentation, operational coordination and client relations. He brings about five years of experience in financial services as a Branch Manager, Senior Executive and Loan Officer with Baroda Global Shared Services, Urban Living Finance and Tata Capital Micro Finance. He holds an M.A. in Political Science and a B.A. in English Literature from the University of Kota.",
+  },
+  {
     name: "Vikram Singh Bairwa",
     role: "Office Administration & Operations Support",
     initials: "VB",
@@ -463,6 +470,32 @@ export const advocates: AdvocateProfile[] = [
       "Legal Strategy Support",
     ],
     experience: "Practising advocate at the Sessions Court, Bani Park, Jaipur, managing case files, reviewing legal documents, drafting applications, notices and case summaries, and assisting in case preparation and legal strategy.",
+  },
+  {
+    slug: "rahul-kulshrestha",
+    name: "Rahul Kulshrestha",
+    role: "Legal Professional & Researcher",
+    initials: "RK",
+    image: "/rahul-kulshrestha.webp",
+    allProfilesOnly: true,
+    shortBio: "AIBE-qualified legal professional and researcher focused on constitutional law, international arbitration, cyber law and data protection.",
+    biography: "Rahul Kulshrestha is a multidisciplinary legal professional, researcher and educator based in New Delhi, with an academic background in law, technology, political science and international relations. He holds an LL.B. (First Division) from Dr. Bhimrao Ambedkar Law University, Jaipur, and a B.Tech. in Computer Science Engineering from A.P.J. Abdul Kalam Technical University, and has cleared the All India Bar Examination (AIBE). His legal interests span constitutional law, criminal law and civil procedure, international law and arbitration, and cyber law and data protection, and his ongoing research examines international arbitration, emerging technologies and data protection within the Indian legal framework. Having twice appeared in the UPSC Civil Services Mains Examination, he brings a thorough understanding of governance, public administration and constitutional principles, combining legal knowledge, technical proficiency and analytical thinking in his professional approach.",
+    qualifications: [
+      "LL.B. (2024, First Division) — Dr. Bhimrao Ambedkar Law University, Jaipur",
+      "B.Tech. in Computer Science Engineering (2017) — A.P.J. Abdul Kalam Technical University",
+      "All India Bar Examination (AIBE) — Qualified",
+    ],
+    practiceAreas: [
+      "Constitutional Law",
+      "Criminal Law and Civil Procedure",
+      "International Law and Arbitration",
+      "Cyber Law and Data Protection",
+      "Legal Research and Analysis",
+      "Legal Drafting and Documentation",
+      "Governance and Public Policy",
+      "AI-Assisted Legal Research",
+    ],
+    experience: "Experienced educator and mentor for Civil Services aspirants: History & International Relations Faculty at Forum IAS, Bangalore (2026 – present), under the Government of Karnataka Minority Education Development Programme; Current Affairs Faculty at Grace IAS Academy, Bangalore (2025 – 2026); Guest Lecturer in Political Science, Constitutional Studies and International Law at Women's PG College, Rajasthan (2021 – 2022); and UPSC Faculty at StudyIQ, New Delhi (2018 – 2021). He has also served as a Political Science and International Relations mentor in Kohima, Nagaland, and earlier worked as a Web Developer & Business Analyst at Crew Karma, Bangalore (2016 – 2017).",
   },
 ];
 
