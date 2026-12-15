@@ -393,8 +393,12 @@ export const advocates: AdvocateProfile[] = [
     initials: "AG",
     image: "/akshay.jpeg",
     shortBio: "Legal professional specializing in corporate law, property matters, regulatory compliance, and GST and taxation.",
-    biography: "Adv. Akshay Rai Goyal is a legal professional specializing in Corporate & Company Law, Property Matters, Legal Drafting, Regulatory Compliance, and GST and Taxation. With extensive experience in finance, accounting, and auditing, he brings a multidisciplinary perspective to legal and corporate matters. He is also pursuing Company Secretary (CS) Professional qualifications, strengthening his expertise in corporate governance and compliance.",
-    qualifications: ["LL.B.", "B.A.", "CS (Professional) Pursuing"],
+    biography: "Adv. Akshay Rai Goyal is a legal professional specializing in Corporate & Company Law, Property Matters, Legal Drafting, Regulatory Compliance, and GST and Taxation. With extensive experience in finance, accounting, and auditing, he brings a multidisciplinary perspective to legal and corporate matters. He has also completed the Company Secretary (CS) Professional qualification from the Institute of Company Secretaries of India (ICSI), strengthening his expertise in corporate governance and compliance.",
+    qualifications: [
+      "LL.B. — St. Wilfred College of Law, University of Rajasthan",
+      "B.Com. (Pass Course) — University Commerce College, University of Rajasthan",
+      "CS (Professional) — Institute of Company Secretaries of India (ICSI)",
+    ],
     practiceAreas: ["Corporate & Company Law", "Property Matters", "Legal Drafting", "Regulatory Compliance", "GST and Taxation"],
   },
   {
